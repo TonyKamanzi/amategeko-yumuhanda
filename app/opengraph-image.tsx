@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Ikizami cy'Umutekano mu Muhanda — quiz yo kwitegura uruhushya rwo gutwara ibinyabiziga";
+export const alt =
+  "Ikizamini – Rwanda Driving Theory Practice Tests | Kwitegura ikizamini cy'amategeko y'umuhanda";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -49,7 +50,7 @@ export default function Image() {
           >
             I
           </div>
-          <div style={{ display: "flex", fontSize: 30, letterSpacing: 6 }}>IKIZAMI</div>
+          <div style={{ display: "flex", fontSize: 30, letterSpacing: 6 }}>IKIZAMINI</div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>
