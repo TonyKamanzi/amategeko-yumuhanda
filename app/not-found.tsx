@@ -3,7 +3,17 @@ import Link from "next/link";
 import { ArrowLeft, CarFront } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Urupapuro ntirubaho | Ikizami",
+  title: "Urupapuro ntirubaho",
+  description:
+    "Urupapuro wagerageje gufungura ntirubaho. Subira ku ikizamini cy'amategeko y'umuhanda.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: {
+      index: false,
+      follow: false,
+    },
+  },
 };
 
 export default function NotFound() {

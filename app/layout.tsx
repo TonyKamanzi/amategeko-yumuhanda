@@ -2,6 +2,14 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import PwaRegister from "@/components/PwaRegister";
+import {
+  SITE_DEFAULT_TITLE,
+  SITE_DESCRIPTION,
+  SITE_KEYWORDS,
+  SITE_NAME,
+  SITE_TITLE_TEMPLATE,
+  SITE_URL,
+} from "@/lib/seo";
 import { TEXT_SIZE_STYLES } from "@/lib/text-size";
 import "./globals.css";
 
@@ -15,24 +23,33 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
-
-const title = "Ikizami cy'Umutekano mu Muhanda | Driving Theory Quiz";
-const description =
-  "Kwitegura ikizami cy'umutekano mu muhanda mu Kinyarwanda: ibibazo 20, iminota 20, gutsinda 12/20.";
+const googleVerification = process.env.GOOGLE_SITE_VERIFICATION;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title,
-  description,
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SITE_DEFAULT_TITLE,
+    template: SITE_TITLE_TEMPLATE,
+  },
+  description: SITE_DESCRIPTION,
+  keywords: SITE_KEYWORDS,
   manifest: "/manifest.webmanifest",
-  applicationName: "Ikizami",
+  applicationName: SITE_NAME,
   appleWebApp: {
     capable: true,
-    title: "Ikizami",
+    title: SITE_NAME,
     statusBarStyle: "default",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
   icons: {
     icon: [
@@ -48,18 +65,26 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title,
-    description,
+    title: SITE_DEFAULT_TITLE,
+    description: SITE_DESCRIPTION,
     url: "/",
-    siteName: "Ikizami",
+    siteName: SITE_NAME,
     locale: "rw_RW",
+    alternateLocale: ["en_RW"],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title,
-    description,
+    title: SITE_DEFAULT_TITLE,
+    description: SITE_DESCRIPTION,
   },
+  ...(googleVerification
+    ? {
+        verification: {
+          google: googleVerification,
+        },
+      }
+    : {}),
 };
 
 // Next.js 14+ requires theme colours in the viewport export, not metadata.
