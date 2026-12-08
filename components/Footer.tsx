@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import { useEffect, useState } from "react";
 
 const creatorLinks = [
   { label: "company", href: "https://www.orlabs.co.rw/" },
@@ -13,16 +14,21 @@ const creatorLinks = [
 ];
 
 export default function Footer() {
+  const [year, setYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
   return (
     <footer className="border-t border-border-soft/70 bg-background/60 py-6">
       <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-4 px-4 sm:px-6">
         <p className="text-center text-xs leading-relaxed text-muted">
-     Kwitegura gukorera uruhushya rw’agateganyo rwo gutwara ibinyabiziga.
+          Kwitegura gukorera uruhushya rw’agateganyo rwo gutwara ibinyabiziga.
         </p>
 
         <div className="flex w-full flex-col items-center gap-3 border-t border-border-soft/60 pt-4">
           <p className="text-xs font-medium text-foreground/80">
-            Yubatswe na Orlabs Tech Industries © {new Date().getFullYear()}
+            Yubatswe na Orlabs Tech Industries © {year ?? ""}
           </p>
           <nav
             aria-label="Kamanzi Tony links"
