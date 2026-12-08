@@ -1,15 +1,15 @@
 import { ArrowUpRight } from "lucide-react";
 
 const creatorLinks = [
-  { label: "Portfolio", href: "https://kamanzi-tony-portfolio.vercel.app" },
-  { label: "GitHub", href: "https://github.com/TonyKamanzi" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/kamanzi-tony-me" },
+  { label: "company", href: "https://www.orlabs.co.rw/" },
+  { label: "GitHub", href: "https://github.com/techrevolutionrwanda" },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/orlabs-tech-industries-55a357453/",
+  },
   { label: "X", href: "https://x.com/tony_kamanzi" },
   { label: "Instagram", href: "https://www.instagram.com/t.on.y.x/" },
-  {
-    label: "Facebook",
-    href: "https://web.facebook.com/profile.php?id=100070135903692",
-  },
+ 
 ];
 
 export default function Footer() {
@@ -22,7 +22,7 @@ export default function Footer() {
 
         <div className="flex w-full flex-col items-center gap-3 border-t border-border-soft/60 pt-4">
           <p className="text-xs font-medium text-foreground/80">
-            Yubatswe na Kamanzi Tony
+            Yubatswe na Orlabs Tech Industries © {new Date().getFullYear()}
           </p>
           <nav
             aria-label="Kamanzi Tony links"

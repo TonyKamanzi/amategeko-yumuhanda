@@ -1,7 +1,7 @@
 import { MessageCircle } from "lucide-react";
 
-// Creator's public number (listed on kamanzi-tony-portfolio.vercel.app).
-const WHATSAPP_URL = "https://wa.me/250780924626";
+
+const WHATSAPP_URL = "https://wa.me/+250792778698";
 
 export default function WhatsAppLink() {
   return (
