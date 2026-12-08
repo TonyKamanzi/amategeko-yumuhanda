@@ -41,17 +41,25 @@ export default function StartScreen({ onStart }: StartScreenProps) {
         <div aria-hidden className="imigongo-band h-3 w-full" />
         <div className="flex flex-col items-center gap-5 px-6 py-12 text-center sm:px-12 sm:py-16">
 
-            <Image src="/assets/images.jpeg" alt="Rwanda Flag" width={200} height={200} className="rounded-4xl" />
+            <Image
+              src="/assets/images.jpeg"
+              alt="Icyapa cyo guhagarara (STOP road sign) — kwitegura ikizamini cy'amategeko y'umuhanda"
+              width={260}
+              height={146}
+              loading="eager"
+              fetchPriority="high"
+              className="rounded-4xl"
+            />
         
 
           <h1 className="max-w-2xl text-2xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
-            Tangira Uyu Munsi witegure 
+            Tangira Uyu Munsi Witegure Ikizamini cy&rsquo;Amategeko y&rsquo;Umuhanda
           </h1>
           <p className="max-w-xl text-lg leading-relaxed text-muted">
-            Uri kwitegura Gukorera uruhushya rw&rsquo;agateganyo rwo gutwara
-            ibinyabiziga. Ibi bizagufasha kwitegura neza ikizami
-            cy&rsquo;umutekano mu muhanda. Niba wumva witeguye, kanda kuri buto
-            iri hasi kugirango utangire ikizami.
+            Uri kwitegura gukorera uruhushya rwo gutwara ibinyabiziga mu Rwanda?
+            Ikizamini igufasha kwitoza ibibazo by&rsquo;amategeko y&rsquo;umuhanda
+            (Rwanda driving theory test) binyuze mu bizamini by&rsquo;imyitozo
+            bikorwa mu buryo butunganye. Kanda kuri buto iri hasi kugira ngo utangire.
           </p>
           <div className="mt-2 flex items-center gap-2 rounded-full border border-rwanda-green/25 bg-rwanda-green/10 px-4 py-2 text-sm font-medium text-rwanda-green dark:text-emerald-300">
             <ShieldCheck className="h-4 w-4" aria-hidden />

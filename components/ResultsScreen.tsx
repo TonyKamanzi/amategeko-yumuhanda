@@ -292,7 +292,7 @@ export default function ResultsScreen({
                   <div className="mt-4 flex justify-center">
                     <Image
                       src={question.image.src}
-                      alt="Ishusho ijyanye n'iki kibazo"
+                      alt={`Icyapa cy'umuhanda cyangwa igishushanyo cy'ikibazo cya ${index + 1}`}
                       width={question.image.width}
                       height={question.image.height}
                       sizes="(min-width: 640px) 22rem, 92vw"

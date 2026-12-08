@@ -188,7 +188,7 @@ export default function QuizScreen({
           <div className="mt-5 flex justify-center">
             <Image
               src={question.image.src}
-              alt="Ishusho ijyanye n'iki kibazo"
+              alt={`Icyapa cy'umuhanda cyangwa igishushanyo cy'ikibazo cya ${current + 1}`}
               width={question.image.width}
               height={question.image.height}
               sizes="(min-width: 640px) 26rem, 92vw"
