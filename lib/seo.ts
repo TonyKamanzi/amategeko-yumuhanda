@@ -1,7 +1,9 @@
 import { TOTAL_BANK, TOTAL_QUESTIONS, PASS_MARK } from "./quiz";
 
+export const PRODUCTION_URL = "https://ikizamini.orlabs.co.rw";
+
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://ikizamini.orlabs.co.rw"
+  process.env.NEXT_PUBLIC_SITE_URL || PRODUCTION_URL
 ).replace(/\/+$/, "");
 
 export const SITE_NAME = "Ikizamini";
@@ -23,12 +25,6 @@ export const SITE_KEYWORDS = [
   "Ikizami cy'umutekano mu muhanda",
   "Rwanda provisional driving license practice",
 ];
-
-/**
- * Last meaningful content/application update for sitemap `lastmod`.
- * Kept deterministic so prerendered sitemap output does not drift per request.
- */
-export const SITE_LAST_MODIFIED = new Date("2026-12-08T00:00:00.000Z");
 
 export function buildHomeJsonLd() {
   const organizationId = `${SITE_URL}/#organization`;
